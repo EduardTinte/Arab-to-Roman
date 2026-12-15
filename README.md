@@ -6,4 +6,4 @@ Programul va lua un număr cu cifre arabe de la utilizator. Apoi numărul va fi 
 ## Constângeri
 - Numărul citit trebuie să fie între 1 și 3999;(Deși ar fi interesant dacă am avea o cifră romană pentru numărul 5000 și 10000, cum ar fi R și F. Ar fi interesant să implementez asta ca o glumă)
 ## Mai multe
-Dacă ești în schimb interesat în a transforma un număr cu cifre arabe în unul cu cifre romane, aici este un link pentru un repo în care se abordează această problemă: https://github.com/EduardTinte/Roman_to_Arab ;
+Dacă ești în schimb interesat în a transforma un număr cu cifre romane în unul cu cifre arabe, aici este un link pentru un repo în care se abordează această problemă: https://github.com/EduardTinte/Roman_to_Arab ;
